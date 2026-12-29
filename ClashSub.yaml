@@ -14,20 +14,6 @@ proxies:
   reality-opts:
     public-key: -GlNkHEyLatb1-CKZifHDU0CTTOISekBsh6x1gT1lg0
     short-id: 'a3f9c2e17b4d8065'
-- name: 野草云_香港Reality
-  type: vless
-  server: 38.207.179.160
-  port: 443
-  uuid: 38173b83-373b-444d-aa4f-aab2a55a2df6
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.bing.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 8PqflsXlbFU9FIEtx6UyPoc_KViutoHg0fwtwjCcl3w
-    short-id: '99'
 proxy-groups:
 - name: 我的节点
   type: select
@@ -35,12 +21,10 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - 搬瓦工_洛杉矶Reality
-  - 野草云_香港Reality
 - name: 自动选择
   type: url-test
   proxies:
   - 搬瓦工_洛杉矶Reality
-  - 野草云_香港Reality
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -48,7 +32,6 @@ proxy-groups:
   type: fallback
   proxies:
   - 搬瓦工_洛杉矶Reality
-  - 野草云_香港Reality
   url: https://www.gstatic.com/generate_204
   interval: 300
 rules:
